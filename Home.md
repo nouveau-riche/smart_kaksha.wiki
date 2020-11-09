@@ -5,7 +5,7 @@ Welcome to the collage_classroom wiki!
 
 Building a Mobile application(Android and iOS) for collages that aims to simplify creating, distributing and grading assignments. The primary purpose of Collage Classroom is to streamline the process of sharing files and notes between teachers and students.
 
-Collage Classroom Features:
+## Collage Classroom Features:
 
 * Splash
 * Login
