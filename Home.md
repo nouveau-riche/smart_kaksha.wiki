@@ -19,6 +19,6 @@ Collage Classroom Features:
 * Unenrol From Joined Class
 * Share Invitation Code
 * Submit Assignment
+* Delete Submitted Assignment
 * See Classroom Stream
 * See Students Joined 
-* Delete Submitted Assignment
