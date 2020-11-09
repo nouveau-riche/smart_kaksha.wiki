@@ -1,3 +1,7 @@
+
+***
+
+***
 Welcome to the collage_classroom wiki!
 
 Boilerplate Project
