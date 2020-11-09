@@ -10,14 +10,15 @@ Collage Classroom Features:
 
 * Splash
 * Login
-* Home
 * Routing
-* Theme
-* Dio
-* Database
-* Encryption
-* Validation
-* Code Generation
-* User Notifications
-* Logging
-* Dependency Injection
+* Create Classroom
+* Join Classroom
+* Edit Classroom by Instructor
+* Classroom Details for Students
+* Post Assignment by Instructor
+* Unenrol From Joined Class
+* Share Invitation Code
+* Submit Assignment
+* See Classroom Stream
+* See Students Joined 
+* Delete Submitted Assignment
