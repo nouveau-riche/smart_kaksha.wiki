@@ -21,3 +21,9 @@ Building a Mobile application(Android and iOS) for collages that aims to simplif
 * Delete Submitted Assignment
 * See Classroom Stream
 * See Students Joined 
+
+## Upcoming Features:
+
+* Side Drawer
+* Change Profile Picture
+* Send Notification on assignment uploaded by Instructor
