@@ -1,4 +1,4 @@
-Welcome to the collage_classroom wiki!
+Welcome to the smart kaksha wiki!
 
 # **Smart Kaksha**
 
